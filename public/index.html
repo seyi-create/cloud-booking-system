@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudStay | Online Booking</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">CloudStay</h2>
+
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#rooms">Rooms</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+            <a href="#rooms" class="nav-button">Book Now</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="subtitle">WELCOME TO CLOUDSTAY</p>
+                <h1>Find Your Perfect Stay</h1>
+                <p>
+                    Discover comfortable rooms and enjoy
+                    a simple and convenient booking experience.
+                </p>
+                <a href="#rooms" class="primary-button">Explore Rooms</a>
+            </div>
+        </section>
+
+        <section class="rooms-section" id="rooms">
+            <div class="section-heading">
+                <p class="subtitle">OUR ACCOMMODATION</p>
+                <h2>Explore Our Rooms</h2>
+                <p>Choose a room that suits your comfort and budget.</p>
+            </div>
+
+            <div class="room-container" id="room-container">
+                <!-- Room cards will be added using JavaScript -->
+            </div>
+        </section>
+<section class="booking-section" id="booking">
+    <div class="section-heading">
+        <p class="subtitle">MAKE A RESERVATION</p>
+        <h2>Book Your Stay</h2>
+        <p>Complete the form below to reserve your room.</p>
+    </div>
+
+    <form id="booking-form">
+
+        <label for="selected-room">Selected Room</label>
+        <input
+            type="text"
+            id="selected-room"
+            placeholder="Select a room first"
+            readonly
+            required
+        >
+
+        <label for="check-in">Check-in Date</label>
+        <input type="date" id="check-in" required>
+
+        <label for="check-out">Check-out Date</label>
+        <input type="date" id="check-out" required>
+
+        <label for="guests">Number of Guests</label>
+        <input
+            type="number"
+            id="guests"
+            min="1"
+            max="5"
+            value="1"
+            required
+        >
+
+        <p id="booking-total">Total: ₦0</p>
+
+        <button type="submit" class="book-button">
+            Confirm Booking
+        </button>
+
+        <p id="booking-message"></p>
+
+    </form>
+</section>
+        <section class="about-section" id="about">
+            <h2>About CloudStay</h2>
+            <p>
+                CloudStay makes finding and booking comfortable
+                accommodation simple, convenient and reliable.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 CloudStay. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

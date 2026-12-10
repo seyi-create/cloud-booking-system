@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudStay - Bookings Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>CloudStay Admin Dashboard</h1>
+        <p>Manage and view customer bookings</p>
+    </header>
+
+    <main class="dashboard-container">
+
+<div class="stats-container">
+
+    <div class="stat-card">
+        <h3>Total Bookings</h3>
+        <p id="total-bookings">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Total Revenue</h3>
+        <p id="total-revenue">₦0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Pending Bookings</h3>
+        <p id="pending-bookings">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Confirmed Bookings</h3>
+        <p id="confirmed-bookings">0</p>
+    </div>
+
+</div>
+<button id="logout-button">Logout</button>
+
+        <h2>All Customer Bookings</h2>
+
+        <button onclick="loadBookings()">Refresh Bookings</button>
+
+        <p id="dashboard-message">Loading bookings...</p>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Booking ID</th>
+                        <th>Room</th>
+                        <th>Check-in</th>
+                        <th>Check-out</th>
+                        <th>Guests</th>
+                        <th>Total Price</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="bookings-table">
+                </tbody>
+            </table>
+        </div>
+
+        <a href="index.html">Back to Home</a>
+
+    </main>
+<script src="js/bookings.js"></script>
+</body>
+</html>
