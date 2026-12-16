@@ -47,7 +47,7 @@ function displayRooms() {
         roomCard.classList.add("room-card");
 
         roomCard.innerHTML = `
-            <img src="${room.image_url}" alt="${room.name}">
+            <img src="/${room.image}" alt="${room.name}">
 
             <div class="room-info">
 
